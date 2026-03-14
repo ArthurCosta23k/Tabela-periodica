@@ -1,117 +1,136 @@
-table {width: 100%;
-    height:100vh;
-    margin: auto;
- 
+*{
+    box-sizing: border-box;
+    margin: 0;
 }
 
-.border { border:solid;
-text-align: center}
+table {width: 100%;
+    height: 100vh;
+    margin: auto;
+    
+    }
+    
+ table{
+  width: 100%;
+  height: 100vh;
+  margin: auto;
+  border-collapse: collapse;
+}
+
 
 td{
+  width: 5%;
+  height: 8vh;
+  border: none;
+}
+
+
+.border{
+  border: 1px solid #444;
+  text-align: center;
+  border-radius: 4px;
+}
+
+ td{
     width: 5%;
     height: 8vh;
+ }
+ 
+h2{
+    font-family: "Open Sans", sans-serif;
+}
+
+.vazio{
+height: 6vh;
+}
+.nao-metais{
+    background-color: #7fda9a;
+}
+.gases-nobres{
+    background-color:#80a1df;
+}
+.metais-alcalinos{
+    background-color: #d3a05e;
+}
+.metais-alcalino-terrosos{
+    background-color: #d3d174;
+}
+.semimetais{
+    background-color: rgb(71, 119, 119);
+}
+.halogenios{
+    background-color: rgb(125, 218, 221);
+}
+.outros-metais{
+    background-color: rgb(228, 146, 228);
+}
+.metais-transicao{
+    background-color:rgb(124, 60, 68);
+}
+.lantanideos{
+    background-color: rgb(96, 141, 156);
+}
+.actinideos{
+    background-color: rgb(101, 69, 131);;
+}
+.legenda{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-top:15px;
+    font-size:14px;
+  }
+  
+  .item{
+    display:flex;
+    align-items:center;
+  }
+  
+  .box{
+    width:14px;
+    height:14px;
+    margin-right:6px;
+    border:1px solid #000;
+  }
+  
+  
+
+body{
+  font-family: "Segoe UI", Arial, sans-serif;
 }
 
 
-.cor1{
- background-color: rgba(134, 235, 3, 0.555);
+.legenda{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:18px;
+  margin-top:25px;
+  padding:10px;
+  font-size:15px;
 }
 
-.gasesnobres{
-background-color: rgba(16, 94, 238, 0.829);
+
+.item{
+  display:flex;
+  align-items:center;
+  padding:4px 8px;
 }
 
-.metaisalcalinos{
-    background-color: rgba(219, 128, 9, 0.911);
-    }
 
-    .metalemtransição{
+.box{
+  width:16px;
+  height:16px;
+  margin-right:8px;
+  border:1px solid #333;
+  border-radius:3px;
+}
 
-    background-color: rgb(255, 110, 91);
-    }
+  #qNaoMetais{
+   background-color: #1fb24a;
+   height: 15px;
+   width: 15px;
+  }
+  h1 {
 
-    .metalterroso{
-        background-color: rgb(255, 255, 56);
-    }
-
-    .outrosmetais{
-
-        background-color: rgb(143, 173, 255);
-    }
-
-    .semimetais{
-        background-color: rgb(25, 153, 125);
-    }
-
-    .Halogênios{
-
-        background-color: rgb(160, 178, 226);
-    }
-
-    .Lantanídeos{
-        background-color: rgb(37, 157, 179);
-    }
-
-    .Actinídios{
-        background-color: rgb(199, 96, 147);
-    }
-
-    .box-Naometais{width: 14px;
-    height: 14px;
-    margin-right: 6px;
-    margin-left: 60%;
-    border:2px solid rgba(134, 235, 3, 0.555)}
-
-    .box-Metaisalcalinos{width: 14px;
-    height: 14px;
-    margin-right: 6px;
-    margin-left: 60%;
-    border:2px solid rgba(219, 128, 9, 0.911)}
-
-    .box-Semimetais{width: 14px;
-    height: 14px;
-    margin-right: 6px;
-    margin-left: 60%;
-    border:2px solid rgb(25, 153, 125)}
-
-    .box-Outrosmetais{width: 14px;
-    height: 14px;
-    margin-right: 6px;
-    margin-left: 60%;
-    border:2px solid rgb(143, 173, 255)}
-
-    .box-Lantanídeos{width: 14px;
-    height: 14px;
-    margin-right: 6px;
-    margin-left: 60%;
-    border:2px solid rgb(37, 157, 179)}
-
-    .box-Gasesnobres{width: 14px;
-    height: 14px;
-    margin-right: 6px;
-    margin-left: 60%;
-    border:2px solid rgba(16, 94, 238, 0.829)}
-
-    .box-Metaisalcalino-terrosos{width: 14px;
-    height: 14px;
-    margin-right: 6px;
-    margin-left: 60%;
-    border:2px solid rgb(255, 255, 56)}
-
-    .box-Halogênios{width: 14px;
-    height: 14px;
-    margin-right: 6px;
-    margin-left: 60%;
-    border:2px solid rgb(160, 178, 226)}
-
-    .box-Metaisdetransição{width: 14px;
-    height: 14px;
-    margin-right: 6px;
-    margin-left: 60%;
-    border:2px solid rgb(255, 110, 91)}
-
-    .box-Actinídios{width: 14px;
-    height: 14px;
-    margin-right: 6px;
-    margin-left: 60%;
-    border:2px solid rgb(199, 96, 147)}
+    text-align: center;
+  }
